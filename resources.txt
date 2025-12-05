@@ -1,0 +1,6 @@
+- https://www.reddit.com/r/LangChain/comments/1b21o14/vectorstore_as_retriever_also_return_scores/
+- https://stackoverflow.com/questions/77686877/langchain-and-rag-does-not-properly-retrieve-the-parts-of-the-document-i-need
+- https://huggingface.co/blog/ngxson/make-your-own-rag
+
+Groq:
+- https://reference.langchain.com/python/integrations/langchain_groq/
